@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="lo">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d25">
+<title>DO GAME | ຮ້ານຄ້າເກມ</title>
+<style>
+:root{--bg:#070d22;--panel:#101a3b;--line:#293b87;--purple:#7415e8;--blue:#147bff;--gold:#ffd51c;--white:#f5f7ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#14245b 0,#070d22 48%);color:var(--white);font-family:system-ui,"Noto Sans Lao",sans-serif}
+.wrap{max-width:980px;margin:auto;padding:18px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{font-size:clamp(28px,6vw,46px);font-weight:950;font-style:italic;letter-spacing:-1px}.brand span{color:#b64cff}.sub{color:#cbd6ff;margin-top:-5px}.wallet{border:1px solid #3859ff;border-radius:18px;padding:12px 16px;background:#0c1736;font-weight:700}.wallet strong{display:block;color:var(--gold);font-size:22px}.search{width:100%;margin:20px 0;padding:15px 18px;border:1px solid #394bb0;border-radius:30px;background:#101b42;color:white;font-size:16px}.hero{border:1px solid #334ee9;border-radius:22px;padding:30px 18px;text-align:center;background:linear-gradient(115deg,#271078,#075bbd 55%,#170a49);box-shadow:0 12px 35px #0008}.hero h1{font-size:clamp(28px,7vw,54px);margin:0;color:#ffe12b;text-shadow:0 4px #7d2b00}.hero p{font-size:18px;margin:8px 0 0}.section{display:flex;align-items:center;justify-content:space-between;margin:28px 0 14px}.section h2{font-size:23px;margin:0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.item{overflow:hidden;border:1px solid #3549a0;border-radius:20px;background:linear-gradient(145deg,#14234a,#0b1230);box-shadow:0 8px 20px #0005}.art{height:135px;display:grid;place-items:center;font-size:54px;font-weight:900;background:linear-gradient(135deg,#4520aa,#0874d9);text-shadow:0 4px 15px #000}.item:nth-child(2) .art{background:linear-gradient(135deg,#35425c,#d66b19)}.item:nth-child(3) .art{background:linear-gradient(135deg,#0067c9,#5222b6)}.item:nth-child(4) .art{background:linear-gradient(135deg,#9d183f,#25105b)}.info{padding:14px}.info h3{margin:0 0 6px;font-size:18px}.price{color:var(--gold);font-size:23px;font-weight:900}.buy{width:100%;margin-top:10px;padding:12px;border:0;border-radius:14px;background:linear-gradient(90deg,#6510d7,#8d20ee);color:white;font-size:17px;font-weight:800}.note{margin:22px 0;padding:14px;border:1px solid #3549a0;border-radius:14px;color:#cbd6ff;background:#0d1735;line-height:1.7}.foot{text-align:center;color:#8998ca;padding:24px 0 8px;font-size:13px}
+@media(max-width:560px){.wrap{padding:14px}.grid{gap:10px}.art{height:105px;font-size:42px}.info{padding:11px}.info h3{font-size:16px}.price{font-size:20px}.wallet strong{font-size:18px}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="top"><div><div class="brand">🎮 DO <span>GAME</span></div><div class="sub">ຮ້ານຂາຍສິນຄ້າເກມອອນລາຍ</div></div><div class="wallet">ກະເປົາເງິນ<strong>0 ₭</strong></div></header>
+<input class="search" id="search" placeholder="ຄົ້ນຫາສິນຄ້າ..." aria-label="ຄົ້ນຫາສິນຄ້າ">
+<section class="hero"><h1>DO GAME</h1><p>ສິນຄ້າເກມ ແລະ ໂປຣໄຟລ໌ເກມ</p></section>
+<div class="section"><h2>ລາຍການສິນຄ້າ</h2></div>
+<section class="grid" id="products">
+<article class="item" data-name="free fire"><div class="art">🔥 FREE FIRE</div><div class="info"><h3>ໂປຣໄຟລ໌ Free Fire</h3><div class="price">50,000 ₭</div><button class="buy" onclick="buyNotice()">ຊື້ສິນຄ້າ</button></div></article>
+<article class="item" data-name="pubg"><div class="art">🎯 PUBG</div><div class="info"><h3>ໂປຣໄຟລ໌ PUBG Mobile</h3><div class="price">70,000 ₭</div><button class="buy" onclick="buyNotice()">ຊື້ສິນຄ້າ</button></div></article>
+<article class="item" data-name="mobile legends"><div class="art">⚔️ MLBB</div><div class="info"><h3>ໂປຣໄຟລ໌ Mobile Legends</h3><div class="price">45,000 ₭</div><button class="buy" onclick="buyNotice()">ຊື້ສິນຄ້າ</button></div></article>
+<article class="item" data-name="roblox"><div class="art">🧱 ROBLOX</div><div class="info"><h3>ໂປຣໄຟລ໌ Roblox</h3><div class="price">40,000 ₭</div><button class="buy" onclick="buyNotice()">ຊື້ສິນຄ້າ</button></div></article>
+</section>
+<div class="note">ໝາຍເຫດ: ນີ້ແມ່ນໜ້າຮ້ານຕົວຢ່າງ. ລະບົບສະມາຊິກ, ການຊຳລະເງິນ, ກະເປົາເງິນ ແລະ ການສົ່ງລະຫັດສິນຄ້າ ຍັງບໍ່ໄດ້ເຊື່ອມຕໍ່. ປຸ່ມຊື້ຈະບໍ່ຫັກເງິນ ຫຼື ຢືນຢັນການຊື້ຈິງ.</div>
+<footer class="foot">© DO GAME</footer>
+</main>
+<script>
+function buyNotice(){alert("ລະບົບຊື້ສິນຄ້າຍັງບໍ່ພ້ອມໃຊ້ງານ. ກະລຸນາລໍຖ້າການເຊື່ອມຕໍ່ລະບົບຊຳລະເງິນ.");}
+document.getElementById("search").addEventListener("input",e=>{let q=e.target.value.toLowerCase();document.querySelectorAll(".item").forEach(x=>x.style.display=x.dataset.name.includes(q)||x.innerText.toLowerCase().includes(q)?"":"none");});
+</script></body></html>
